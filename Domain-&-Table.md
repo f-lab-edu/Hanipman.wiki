@@ -23,7 +23,7 @@
 * 회원은 여러 음식을 주문할 수 있다. 한번 주문할 때 여러 음식을 선택할 수 있다. [회원 - 주문 - 음식] 이 N:N:N 관계이다. 
 > E-R 다이어그램
 
-![Entity Relationship Diagram for Enrollment System](https://github.com/f-lab-edu/Hanipman/assets/23074069/1320e9d4-a5d5-4744-9d43-33a845091e6f)
+![Entity Relationship Diagram for Enrollment System](https://github.com/f-lab-edu/Hanipman/assets/23074069/05d9cd81-5dab-4d40-b100-59dc3fe94bf5)
 
 
 > 도메인설계
