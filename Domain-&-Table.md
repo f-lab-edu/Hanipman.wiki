@@ -21,7 +21,10 @@
 ### 도메인과 테이블 설계
 > 도메인의 관계와 제약조건
 * 회원은 여러 음식을 주문할 수 있다. 한번 주문할 때 여러 음식을 선택할 수 있다. [회원 - 주문 - 음식] 이 N:N:N 관계이다. 
-* E-R 다이어그램
+> E-R 다이어그램
+
+![Entity Relationship Diagram for Enrollment System](https://github.com/f-lab-edu/Hanipman/assets/23074069/1320e9d4-a5d5-4744-9d43-33a845091e6f)
+
 
 > 도메인설계
 1) 회원(Member) : 고유값(id), 이름(name), 주소(address), 주문리스트(orders) 
