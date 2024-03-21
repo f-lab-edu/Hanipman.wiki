@@ -16,6 +16,7 @@
 
 ### 프로토타입
 <img width="652" alt="image" src="https://github.com/f-lab-edu/Hanipman/assets/23074069/ba1f376e-fd0e-4f31-883c-315bafa9c725">
+<img width="471" alt="image" src="https://github.com/f-lab-edu/Hanipman/assets/23074069/ce04e5c5-1b88-4a6b-a339-ab5b36b18af6">
 
 
 ### 도메인과 테이블 설계
