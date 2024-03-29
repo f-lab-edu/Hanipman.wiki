@@ -14,10 +14,6 @@
 6) 장바구니가 존재하여 주문전 주문할 내역을 담을 수 있다.
 
 
-### 프로토타입
-<img width="652" alt="image" src="https://github.com/f-lab-edu/Hanipman/assets/23074069/ba1f376e-fd0e-4f31-883c-315bafa9c725"><img width="471" alt="image" src="https://github.com/f-lab-edu/Hanipman/assets/23074069/ce04e5c5-1b88-4a6b-a339-ab5b36b18af6">
-
-
 ### 도메인과 테이블 설계
 > 도메인의 관계와 제약조건
 * 회원은 여러 음식을 주문할 수 있다. 한번 주문할 때 여러 음식을 선택할 수 있다. [회원 - 주문 - 음식] 이 N:N:N 관계이다. 
